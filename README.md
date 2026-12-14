@@ -68,8 +68,6 @@ web development, and computer science.
 
 ### 🌟 Featured Projects
 
-<!-- Add your projects here -->
-
 - [Messenger (Open Source)](https://github.com/ariakr1394/Messenger)
 - [JavaScript Online IDE (Open Source)](https://github.com/ariakr1394/JavascriptOnlineIDE)
 - [Programing test (Open Source)](https://github.com/ariakr1394/ProgramingTest)
