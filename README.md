@@ -81,6 +81,12 @@ web development, and computer science.
 
 ---
 
+### Rate my GitHub!
+
+[![Please Leave a Comment](./assest/button.png)](http://46.100.42.113:9876)
+
+![Rate My GitHub Feedback](http://PUBLIC-IP:9876/api/feedback.svg)
+
 <div align="center">
 
 ### Thanks for visiting my profile! ⭐
