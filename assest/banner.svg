@@ -85,12 +85,6 @@
     <text x="65" y="83"
           text-anchor="middle"
           font-size="70">🖐️</text>
-    <text x="65" y="112"
-          text-anchor="middle"
-          font-size="15"
-          fill="white"
-          font-family="Arial"
-          font-weight="bold">HI FIVE!</text>
   </g>
 
 </svg>
