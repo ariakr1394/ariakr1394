@@ -86,7 +86,7 @@ web development, and computer science.
   
 [![Please Leave a Comment](./assest/button.png)](http://46.100.42.113:9876)
 
-![Rate My GitHub Feedback](http://46.100.42.113:9876/api/feedback.svg)
+![Rate My GitHub Feedback](http://46.100.42.113:9876/api/feedback.svg](http://46.100.42.113:9876/api/feedback.svg?v=2)
 </div>
 
 <div align="center">
