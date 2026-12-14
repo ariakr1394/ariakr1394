@@ -66,6 +66,8 @@ web development, and computer science.
   </picture>
 </div>
 
+---
+
 ### 🌟 Featured Projects
 
 - [Messenger (Open Source)](https://github.com/ariakr1394/Messenger)
