@@ -75,14 +75,14 @@
         font-family="Arial"
         font-size="12"
         fill="#BAE6FD">
-    WELCOME TO MY GITHUB
+    Welcome to my GitHub!
   </text>
 
   <!-- Hi Five -->
   <g transform="translate(690 48)">
     <circle cx="65" cy="65" r="65"
             fill="#38BDF8" opacity=".2"/>
-    <text x="65" y="83"
+    <text x="65" y="65"
           text-anchor="middle"
           font-size="70">🖐️</text>
   </g>
