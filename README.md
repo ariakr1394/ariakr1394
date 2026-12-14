@@ -44,6 +44,7 @@ web development, and computer science.
 - [JavaScript Online IDE (Open Source)](https://github.com/ariakr1394/JavascriptOnlineIDE)
 - [Programing test (Open Source)](https://github.com/ariakr1394/ProgramingTest)
 - [Online Calculator (Open Source)](https://github.com/ariakr1394/OnlineCalculator)
+- [Pico Distance Meter (Open Source)](https://github.com/ariakr1394/pico-distance-meter)
 
 ---
 
