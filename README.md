@@ -82,7 +82,7 @@ web development, and computer science.
 
 ---
 
-### Rate my GitHub!
+### &#128172; Rate my GitHub!
 
 <div align="center">
   
