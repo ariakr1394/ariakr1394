@@ -79,7 +79,6 @@ web development, and computer science.
 - [Online Calculator (Open Source)](https://github.com/ariakr1394/OnlineCalculator)
 - [Pico Distance Meter (Open Source)](https://github.com/ariakr1394/pico-distance-meter)
 - [Rate My Github (Open Source)](https://github.com/ariakr1394/rate-my-github)
-- [NotNet Virus (Open Source)](https://github.com/ariakr1394/NotNet)
 
 ---
 
